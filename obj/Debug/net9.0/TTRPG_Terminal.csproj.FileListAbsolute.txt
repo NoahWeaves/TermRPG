@@ -1,0 +1,14 @@
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/TTRPG_Terminal.GeneratedMSBuildEditorConfig.editorconfig
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/TTRPG_Terminal.AssemblyInfoInputs.cache
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/TTRPG_Terminal.AssemblyInfo.cs
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/TTRPG_Terminal.csproj.CoreCompileInputs.cache
+/Users/noah.weaver/TTRPG_Terminal/bin/Debug/net9.0/TTRPG_Terminal
+/Users/noah.weaver/TTRPG_Terminal/bin/Debug/net9.0/TTRPG_Terminal.deps.json
+/Users/noah.weaver/TTRPG_Terminal/bin/Debug/net9.0/TTRPG_Terminal.runtimeconfig.json
+/Users/noah.weaver/TTRPG_Terminal/bin/Debug/net9.0/TTRPG_Terminal.dll
+/Users/noah.weaver/TTRPG_Terminal/bin/Debug/net9.0/TTRPG_Terminal.pdb
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/TTRPG_Terminal.dll
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/refint/TTRPG_Terminal.dll
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/TTRPG_Terminal.pdb
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/TTRPG_Terminal.genruntimeconfig.cache
+/Users/noah.weaver/TTRPG_Terminal/obj/Debug/net9.0/ref/TTRPG_Terminal.dll

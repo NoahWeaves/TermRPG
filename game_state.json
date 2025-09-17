@@ -1,0 +1,14 @@
+{
+  "Characters": [
+    {
+      "Name": "Hero",
+      "HP": 100,
+      "X": 13,
+      "Y": 0,
+      "Role": 0,
+      "DisplayChar": "@",
+      "Description": "The brave hero."
+    }
+  ],
+  "GameObjects": []
+}
